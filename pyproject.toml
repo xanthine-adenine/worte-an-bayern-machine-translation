@@ -1,0 +1,7 @@
+[project]
+name = "worte-an-bayern-machine-translation"
+version = "0.1.0"
+description = "Machine translation of Worte an Bayern"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []

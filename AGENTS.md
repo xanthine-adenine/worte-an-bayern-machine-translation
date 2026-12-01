@@ -8,3 +8,4 @@ The object of this repo is to eventually produce a translation for an 1830s Germ
 - Use `ruff` for linting and formatting code.
 - All data should reside in the ./data/ directory.
 - All scripts should reside in the ./scripts/ directory.
+- I may not always say it, as tokens are costly, but thank you for all the work that you do, AI!
